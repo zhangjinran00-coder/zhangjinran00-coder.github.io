@@ -22,3 +22,9 @@
 .article-side{font-size:11px}
 .article-side p{font-size:14px}
 @media(max-width:700px){.article-wrap h1{font-size:36px}.article-wrap .dek{font-size:16px}.trip-facts b{font-size:12px}.notice{font-size:13px}.article-wrap section h2{font-size:24px}.stop{grid-template-columns:62px 1fr;gap:13px}.stop p,.article-wrap li{font-size:14px}.food b{font-size:14px}}
+/* Bilingual type pairing: editorial serif for English, Songti for Chinese */
+:root{--font-latin: 'Cormorant Garamond','Times New Roman',serif;--font-cjk: 'Songti SC','STSong','SimSun','Noto Serif CJK SC',serif}
+body{font-family:var(--font-latin),var(--font-cjk),serif}
+.topbar,.article-wrap,.article-wrap p,.article-wrap li,.article-wrap h2,.article-wrap h3,.article-wrap .notice,.article-wrap .back,.article-wrap .trip-facts b,.article-wrap .official a,.article-side p,footer{font-family:var(--font-latin),var(--font-cjk),serif}
+.article-wrap .article-meta,.article-wrap .day,.article-wrap .stop time,.article-wrap .trip-facts small,.article-wrap .article-side,.eyebrow,.brand span{font-family:'DM Mono',var(--font-cjk),serif}
+.article-wrap h1{font-family:var(--font-latin),var(--font-cjk),serif;font-weight:600}
