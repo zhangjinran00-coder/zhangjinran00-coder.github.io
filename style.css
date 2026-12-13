@@ -6,3 +6,6 @@
 body,.topbar,.section,.post,.sidebar,footer{font-family:var(--font-latin),var(--font-cjk),serif}
 .post-title,.section h2,.card h3,.profile-card h2,.extra-grid h3{font-family:var(--font-latin),var(--font-cjk),serif}
 .brand{font-family:var(--font-cjk),serif}
+:root{--font-script:'Dancing Script',cursive;--font-song:'Noto Serif SC','Songti SC','STSong','SimSun',serif}
+body,.topbar,.section,.post,.sidebar,footer,.article-wrap,.article-wrap p,.article-wrap li,.article-wrap h2,.article-wrap h3,.article-wrap .notice,.article-wrap .back,.article-wrap .trip-facts b,.article-wrap .official a,.article-side p{font-family:var(--font-song)}
+.post-title,.section h2,.card h3,.profile-card h2,.extra-grid h3,.article-wrap h1{font-family:var(--font-script),var(--font-song);font-weight:500}

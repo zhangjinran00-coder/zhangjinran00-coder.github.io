@@ -28,3 +28,6 @@ body{font-family:var(--font-latin),var(--font-cjk),serif}
 .topbar,.article-wrap,.article-wrap p,.article-wrap li,.article-wrap h2,.article-wrap h3,.article-wrap .notice,.article-wrap .back,.article-wrap .trip-facts b,.article-wrap .official a,.article-side p,footer{font-family:var(--font-latin),var(--font-cjk),serif}
 .article-wrap .article-meta,.article-wrap .day,.article-wrap .stop time,.article-wrap .trip-facts small,.article-wrap .article-side,.eyebrow,.brand span{font-family:'DM Mono',var(--font-cjk),serif}
 .article-wrap h1{font-family:var(--font-latin),var(--font-cjk),serif;font-weight:600}
+:root{--font-script:'Dancing Script',cursive;--font-song:'Noto Serif SC','Songti SC','STSong','SimSun',serif}
+.article-wrap,.article-wrap p,.article-wrap li,.article-wrap h2,.article-wrap h3,.article-wrap .notice,.article-wrap .back,.article-wrap .trip-facts b,.article-wrap .official a,.article-side p,.topbar,footer{font-family:var(--font-song)}
+.article-wrap h1{font-family:var(--font-script),var(--font-song);font-weight:600}
